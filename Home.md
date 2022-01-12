@@ -49,10 +49,11 @@ the block file contains a header with information on how to change the file manu
 
 # Progress of work
 ## To do [will be populated as work continues, not too many at a time]
-test argparse  
+test argparse  First only display, then do the actual work... 
 ## Work in progress
-add argparse arguments and test them. First only display, then do the actual work... 
+add argparse arguments. 
 add short and long arguments for each command
+show help (usage)
 ## Done
 Github   
 start python file  
