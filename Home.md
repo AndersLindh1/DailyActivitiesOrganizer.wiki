@@ -51,10 +51,11 @@ the block file contains a header with information on how to change the file manu
 ## To do [will be populated as work continues, not too many at a time]
 test argparse  
 ## Work in progress
-check where (if) github stores files locally (asked at the pybites slack git channel)
+add argparse arguments and test them. First only display, then do the actual work... 
 ## Done
 Github   
 start python file  
 begin argparse part  
 check man page info  
 start wiki info?  
+check where (if) github stores files locally (asked at the pybites slack git channel). It doesn't, you need to clone the repository to get it locally. 
