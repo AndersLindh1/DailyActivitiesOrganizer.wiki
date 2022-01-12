@@ -52,6 +52,7 @@ the block file contains a header with information on how to change the file manu
 test argparse  
 ## Work in progress
 add argparse arguments and test them. First only display, then do the actual work... 
+add short and long arguments for each command
 ## Done
 Github   
 start python file  
