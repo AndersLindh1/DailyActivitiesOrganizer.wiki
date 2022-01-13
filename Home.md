@@ -26,22 +26,22 @@ scriptname.py mindfulness done  [mark mindfulness as done for the day] [mindfuln
 
 scriptname.py mindfulness 15  [mark mindfulness as 15 minutes done] if time is greater than estimated time note in logg and mark as done
 
-scriptname.py list [show blocks left today]
+scriptname.py --list [show blocks left today]
 
-scriptname.py today [show all blocks, those done will be marked as done, those with time left will show both time done and time left]
+scriptname.py --today [show all blocks, those done will be marked as done, those with time left will show both time done and time left]
 
-scriptname.py order {blockname} 1 [set blockname as first today, change those beneath. will only affect todays order]  
-scriptname.py order {blockname} random [set blockname as random after those with fixed positions today, will only affect todays order]
+scriptname.py --order {blockname} 1 [set blockname as first today, change those beneath. will only affect todays order]  
+scriptname.py --order {blockname} random [set blockname as random after those with fixed positions today, will only affect todays order]
 
-scriptname.py settings [print block file information and how to change the file] Or perhaps change the file
+scriptname.py --settings [print block file information and how to change the file] Or perhaps change the file
 
-scriptname.py check [check block file is ok (no double ordered blocks and so on)]
+scriptname.py --check [check block file is ok (no double ordered blocks and so on)]
 
-scriptname.py reload [loads block file again to get newly added blocks]
+scriptname.py --reload [loads block file again to get newly added blocks]
 
-scriptname.py shuffle [rerun random order if any blocks have random order]
+scriptname.py --shuffle [rerun random order if any blocks have random order]
 
-scriptname.py add {blockname} {order/"random"} [add a block for just today together with order or random]
+scriptname.py --add {blockname} {order/"random"} [add a block for just today together with order or random]
 
 the block file contains a header with information on how to change the file manually (which is the only way?)
 
@@ -49,9 +49,9 @@ the block file contains a header with information on how to change the file manu
 
 # Progress of work
 ## To do [will be populated as work continues, not too many at a time]
-test argparse  First only display, then do the actual work... 
+create data structure
 ## Work in progress
-add argparse arguments.   
+test argparse  First only display, then do the actual work... 
 add short and long arguments for each command
 show help (usage)
 ## Done
