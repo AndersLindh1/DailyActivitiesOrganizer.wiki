@@ -21,7 +21,7 @@ add block for just today
 file format? JSON? XML?  
 files: log file (date of day, blocks done with time stamp. At the end of the day logg not completed blocks), block file (wiht name of the block, estimated time consumption, order (or ok to put randomly after those with order), perhaps preferred time frame)  
 
-example of how i think the cli will work.
+example of how i think the cli will work.  
 scriptname.py mindfulness done  [mark mindfulness as done for the day] [mindfulness is a blockname]
 
 scriptname.py mindfulness 15  [mark mindfulness as 15 minutes done] if time is greater than estimated time note in logg and mark as done
