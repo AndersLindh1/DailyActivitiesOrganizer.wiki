@@ -49,11 +49,13 @@ the block file contains a header with information on how to change the file manu
 
 # Progress of work
 ## To do [will be populated as work continues, not too many at a time]
-create data structure
+get current time and date (for logging in file)
+write to and load file
 ## Work in progress
 test argparse  First only display, then do the actual work... 
 add short and long arguments for each command
 show help (usage)
+create data structure  
 ## Done
 Github   
 start python file  
