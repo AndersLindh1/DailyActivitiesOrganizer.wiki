@@ -17,7 +17,7 @@ perhaps a weekly mail of status.
 logging includes time marked as done  
 perhaps preferred time for block [i.e. 19:30-20:00]  
 add block for just today  
-list of dictionaries: name, time planned, time spent, order (0 = random), periodicity (if that is a word) (0 = fixed weekdays), weekday(s) [check day of week, use numbers] (only used if periodicity is 0)
+list of dictionaries: name, time planned, time spent, order (0 = random), periodicity (if that is a word) (0 = fixed weekdays), weekday(s) [check day of week, use numbers] (only used if periodicity is 0), current value of "day counter" (day 2 of 3, no activity today but tomorrow)
 
 file format? JSON? XML?  
 files: log file (date of day, blocks done with time stamp. At the end of the day logg not completed blocks), block file (wiht name of the block, estimated time consumption, order (or ok to put randomly after those with order), perhaps preferred time frame)  
