@@ -66,4 +66,5 @@ start python file
 begin argparse part  
 check man page info  
 start wiki info?  
-check where (if) github stores files locally (asked at the pybites slack git channel). It doesn't, you need to clone the repository to get it locally. 
+check where (if) github stores files locally (asked at the pybites slack git channel). It doesn't, you need to clone the repository to get it locally.   
+sort function
