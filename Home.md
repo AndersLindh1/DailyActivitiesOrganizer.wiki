@@ -17,7 +17,8 @@ perhaps a weekly mail of status.
 logging includes time marked as done  
 perhaps preferred time for block [i.e. 19:30-20:00]  
 add block for just today  
-list of dictionaries: id (sorted order, 0 = done: don't show), name, time planned, time spent, order (0 = random), periodicity (if that is a word) (0 = fixed weekdays), weekday(s) [check day of week, use numbers] (only used if periodicity is 0), current value of "day counter" (day 2 of 3, no activity today but tomorrow)
+the background function is used with a argument and scheduled in cron every hour? If wanted: add hours ok to email at random time. Used for reloading activity list the next day, send mail of remaining activities  
+list of dictionaries: id (sorted order, (0 = done: don't show)?), name, time planned, time spent, order (0 = random), periodicity (if that is a word) (0 = fixed weekdays), weekday(s) [check day of week, use numbers] (only used if periodicity is 0), current value of "day counter" (day 2 of 3, no activity today but tomorrow)
 
 file format? JSON? XML?  
 files: log file (date of day, blocks done with time stamp. At the end of the day logg not completed blocks), block file (wiht name of the block, estimated time consumption, order (or ok to put randomly after those with order), perhaps preferred time frame)  
@@ -42,7 +43,9 @@ scriptname.py --reload [loads block file again to get newly added blocks]
 
 scriptname.py --shuffle [rerun random order if any blocks have random order]
 
-scriptname.py --add {blockname} {order/"random"} [add a block for just today together with order or random]
+scriptname.py --add {blockname} {order/"random"} [add a block for just today together with order or random]  
+
+scriptname.py --background {start time, stop time} [for random email send time] time: only hours?
 
 the block file contains a header with information on how to change the file manually (which is the only way?)
 
