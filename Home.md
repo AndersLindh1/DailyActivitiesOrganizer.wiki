@@ -67,6 +67,6 @@ start wiki info?
 check where (if) github stores files locally (asked at the pybites slack git channel). It doesn't, you need to clone the repository to get it locally.   
 sort function
 test argparse  First only display, then do the actual work... 
-show help (usage) 
+show help (usage)   
 create data structure  
 get current time and date (for logging in file)  
