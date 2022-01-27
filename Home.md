@@ -53,10 +53,11 @@ the block file contains a header with information on how to change the file manu
 
 # Progress of work
 ## To do [will be populated as work continues, not too many at a time]
-plan which file to use (block.txt, today.txt, log.txt?)  
-contents of the files
+Get Periodicity, Weekdays and Day_counter into action  
 ## Work in progress
 add short and long arguments for each command  
+plan which file to use (block.txt, today.txt, log.txt?)  
+contents of the files
 write to and load file  
 ## Done
 Github   
