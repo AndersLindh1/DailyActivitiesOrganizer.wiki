@@ -58,7 +58,6 @@ plan which file to use (block.txt, today.txt, log.txt?)
 contents of the files
 ## Work in progress
 add short and long arguments for each command  
-get current time and date (for logging in file)  
 ## Done
 Github   
 start python file  
@@ -70,3 +69,4 @@ sort function
 test argparse  First only display, then do the actual work... 
 show help (usage) 
 create data structure  
+get current time and date (for logging in file)  
