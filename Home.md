@@ -53,15 +53,12 @@ the block file contains a header with information on how to change the file manu
 
 # Progress of work
 ## To do [will be populated as work continues, not too many at a time]
-get current time and date (for logging in file)  
 write to and load file  
 plan which file to use (block.txt, today.txt, log.txt?)  
 contents of the files
 ## Work in progress
-test argparse  First only display, then do the actual work... 
-add short and long arguments for each command
-show help (usage)
-create data structure  
+add short and long arguments for each command  
+get current time and date (for logging in file)  
 ## Done
 Github   
 start python file  
@@ -70,3 +67,6 @@ check man page info
 start wiki info?  
 check where (if) github stores files locally (asked at the pybites slack git channel). It doesn't, you need to clone the repository to get it locally.   
 sort function
+test argparse  First only display, then do the actual work... 
+show help (usage) 
+create data structure  
