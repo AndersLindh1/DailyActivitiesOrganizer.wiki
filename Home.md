@@ -53,11 +53,11 @@ the block file contains a header with information on how to change the file manu
 
 # Progress of work
 ## To do [will be populated as work continues, not too many at a time]
-write to and load file  
 plan which file to use (block.txt, today.txt, log.txt?)  
 contents of the files
 ## Work in progress
 add short and long arguments for each command  
+write to and load file  
 ## Done
 Github   
 start python file  
