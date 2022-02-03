@@ -20,7 +20,7 @@ add block for just today
 the background function is used with a argument and scheduled in cron every hour? If wanted: add hours ok to email at random time. Used for reloading activity list the next day, send mail of remaining activities  
 list of dictionaries: id (sorted order, (0 = done: don't show)?), name, time planned, time spent, order (0 = random), periodicity (if that is a word) (0 = fixed weekdays), weekday(s) [check day of week, use numbers] (only used if periodicity is 0), current value of "day counter" (day 2 of 3, no activity today but tomorrow)
 
-file format? JSON? XML?  
+file format: JSON
 files: log file (date of day, blocks done with time stamp. At the end of the day logg not completed blocks), block file (wiht name of the block, estimated time consumption, order (or ok to put randomly after those with order), perhaps preferred time frame)  
 
 example of how i think the cli will work.  
@@ -32,14 +32,14 @@ scriptname.py --list [show blocks left today]
 
 scriptname.py --today [show all blocks, those done will be marked as done, those with time left will show both time done and time left]
 
-scriptname.py --order {blockname} 1 [set blockname as first today, change those beneath. will only affect todays order]  
-scriptname.py --order {blockname} random [set blockname as random after those with fixed positions today, will only affect todays order]
+#scriptname.py --order {blockname} 1 [set blockname as first today, change those beneath. will only affect todays order]  
+#scriptname.py --order {blockname} random [set blockname as random after those with fixed positions today, will only affect todays order]
 
-scriptname.py --settings [print block file information and how to change the file] Or perhaps change the file
+#scriptname.py --settings [print block file information and how to change the file] Or perhaps change the file
 
 scriptname.py --check [check block file is ok (no double ordered blocks and so on)]
 
-scriptname.py --reload [loads block file again to get newly added blocks]
+#scriptname.py --reload [loads block file again to get newly added blocks]
 
 scriptname.py --shuffle [rerun random order if any blocks have random order]
 
@@ -53,12 +53,12 @@ the block file contains a header with information on how to change the file manu
 
 # Progress of work
 ## To do [will be populated as work continues, not too many at a time]
-Get Periodicity, Weekdays and Day_counter into action  
+rerun shuffle  
+mail function  
+
 ## Work in progress
 add short and long arguments for each command  
-plan which file to use (block.txt, today.txt, log.txt?)  
-contents of the files
-write to and load file  
+ 
 ## Done
 Github   
 start python file  
@@ -71,3 +71,7 @@ test argparse  First only display, then do the actual work...
 show help (usage)   
 create data structure  
 get current time and date (for logging in file)  
+plan which file to use (block.txt, today.txt, log.txt?)
+contents of the files  
+write to and load file     
+Get Periodicity, Weekdays and Day_counter into action    
