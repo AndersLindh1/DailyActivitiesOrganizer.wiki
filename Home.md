@@ -53,7 +53,7 @@ the block file contains a header with information on how to change the file manu
 
 # Progress of work
 ## To do [will be populated as work continues, not too many at a time]
-rerun shuffle  
+
 mail function  
 
 ## Work in progress
@@ -74,4 +74,5 @@ get current time and date (for logging in file)
 plan which file to use (block.txt, today.txt, log.txt?)
 contents of the files  
 write to and load file     
-Get Periodicity, Weekdays and Day_counter into action    
+Get Periodicity, Weekdays and Day_counter into action  
+rerun shuffle  
