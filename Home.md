@@ -47,13 +47,18 @@ scriptname.py --add {blockname} {order/"random"} [add a block for just today tog
 
 scriptname.py --background {start time, stop time} [for random email send time] time: only hours?
 
-the block file contains a header with information on how to change the file manually (which is the only way?)
+#the block file contains a header with information on how to change the file manually (which is the only way?)
 
-
+change time (today, block)  
+remove from block  
+store to block  
+change order (block)  
+change weekdays (block)  
+change periodicity (block)  
 
 # Progress of work
 ## To do [will be populated as work continues, not too many at a time]
-
+edit block file argument
 mail function  
 
 ## Work in progress
