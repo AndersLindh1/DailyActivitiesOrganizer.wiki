@@ -60,11 +60,10 @@ change periodicity (block)
 ## To do [will be populated as work continues, not too many at a time]
 edit block file argument
 mail function    
-
+check which properties is needed for sending email
 
 ## Work in progress
 add short and long arguments for each command    
-read email properties (json)
  
 ## Done
 Github   
@@ -82,4 +81,5 @@ plan which file to use (block.txt, today.txt, log.txt?)
 contents of the files  
 write to and load file     
 Get Periodicity, Weekdays and Day_counter into action  
-rerun shuffle  
+rerun shuffle    
+read email properties (json)
