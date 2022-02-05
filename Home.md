@@ -59,10 +59,12 @@ change periodicity (block)
 # Progress of work
 ## To do [will be populated as work continues, not too many at a time]
 edit block file argument
-mail function  
+mail function    
+
 
 ## Work in progress
-add short and long arguments for each command  
+add short and long arguments for each command    
+read email properties (json)
  
 ## Done
 Github   
