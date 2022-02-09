@@ -58,13 +58,11 @@ change periodicity (block)
 
 # Progress of work
 ## To do [will be populated as work continues, not too many at a time]
-edit block file argument
-mail function    
-check which properties is needed for sending email
+
 
 ## Work in progress
-add short and long arguments for each command    
- 
+
+edit block file argument   
 ## Done
 Github   
 start python file  
@@ -83,3 +81,6 @@ write to and load file
 Get Periodicity, Weekdays and Day_counter into action  
 rerun shuffle    
 read email properties (json)
+mail function    
+check which properties is needed for sending email  
+add short and long arguments for each command    
