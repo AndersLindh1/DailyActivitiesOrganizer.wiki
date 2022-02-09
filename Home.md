@@ -80,7 +80,7 @@ contents of the files
 write to and load file     
 Get Periodicity, Weekdays and Day_counter into action  
 rerun shuffle    
-read email properties (json)
+read email properties (json)  
 mail function    
 check which properties is needed for sending email  
 add short and long arguments for each command    
