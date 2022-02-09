@@ -58,14 +58,13 @@ change periodicity (block)
 
 # Progress of work
 ## To do [will be populated as work continues, not too many at a time]
-change order/weekday for block  
+
 change periodicity for block  
 change planned time for block  
 
 
-## Work in progress
-delete block  
-
+## Work in progress  
+change order/weekday for block  
 
 ## Done
 Github   
@@ -88,4 +87,5 @@ read email properties (json)
 mail function    
 check which properties is needed for sending email  
 add short and long arguments for each command      
-add block  
+add block    
+delete block    
