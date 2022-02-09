@@ -58,11 +58,17 @@ change periodicity (block)
 
 # Progress of work
 ## To do [will be populated as work continues, not too many at a time]
+delete block  
+change order/weekday for block  
+change periodicity for block  
+change planned time for block  
 
 
 ## Work in progress
 
-edit block file argument   
+edit block file argument     
+add block  
+
 ## Done
 Github   
 start python file  
