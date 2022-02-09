@@ -60,7 +60,9 @@ change periodicity (block)
 ## To do [will be populated as work continues, not too many at a time]
 
 change periodicity for block  
-change planned time for block  
+change planned time for block    
+check crontab file structure modification?  
+
 
 
 ## Work in progress  
