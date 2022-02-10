@@ -58,15 +58,10 @@ change periodicity (block)
 
 # Progress of work
 ## To do [will be populated as work continues, not too many at a time]
-
-change periodicity for block  
-change planned time for block    
 check crontab file structure modification?  
 
-
-
 ## Work in progress  
-change order/weekday for block  
+change planned time for block    
 
 ## Done
 Github   
@@ -90,4 +85,6 @@ mail function
 check which properties is needed for sending email  
 add short and long arguments for each command      
 add block    
-delete block    
+delete block      
+change order for block      
+change periodicity/weekday for block  
