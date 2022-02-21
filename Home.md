@@ -61,7 +61,8 @@ change periodicity (block)
 clean out debug and print lines not needed    
 fine tune print statements  
 check std_err messages?  
-more help texts?  
+more help texts?    
+try except for input? 
 
 ## Work in progress  
 check location for files in different OS
