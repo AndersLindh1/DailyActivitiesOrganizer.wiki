@@ -58,10 +58,10 @@ change periodicity (block)
 
 # Progress of work
 ## To do [will be populated as work continues, not too many at a time]
-clean out debug and print lines not needed  
-fine tune print statements
-check std_err messages?
-more help texts?
+clean out debug and print lines not needed    
+fine tune print statements  
+check std_err messages?  
+more help texts?  
 
 ## Work in progress  
 check location for files in different OS
