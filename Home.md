@@ -58,10 +58,13 @@ change periodicity (block)
 
 # Progress of work
 ## To do [will be populated as work continues, not too many at a time]
-check crontab file structure modification?  
+clean out debug and print lines not needed  
+fine tune print statements
+check std_err messages?
+more help texts?
 
 ## Work in progress  
-change planned time for block    
+check location for files in different OS
 
 ## Done
 Github   
@@ -88,3 +91,5 @@ add block
 delete block      
 change order for block      
 change periodicity/weekday for block  
+check crontab file structure modification?    
+change planned time for block    
