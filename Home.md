@@ -63,7 +63,8 @@ fine tune print statements
 check std_err messages?  
 more help texts?    
 try except for input?   
-add periodicity / weekdays for add activity to block (modify addActivity for use with today, pass 0:s ?)  
+add periodicity / weekdays for add activity to block (modify addActivity for use with today, pass 0:s ?)    
+check block change order: possible to exit with same order?
 
 ## Work in progress  
 check location for files in different OS
