@@ -65,7 +65,8 @@ more help texts?
 try except for input?   
 check block change order: possible to exit with same order?
 
-## Work in progress  
+## Work in progress    
+!!addActivity block: max_order is wrong, time_done = null instead of 0. Why??
 check location for files in different OS
 
 ## Done
