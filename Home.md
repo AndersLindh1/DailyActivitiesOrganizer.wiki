@@ -63,7 +63,6 @@ fine tune print statements
 check std_err messages?  
 more help texts?    
 try except for input?   
-add periodicity / weekdays for add activity to block (modify addActivity for use with today, pass 0:s ?)    
 check block change order: possible to exit with same order?
 
 ## Work in progress  
@@ -95,4 +94,5 @@ delete block
 change order for block      
 change periodicity/weekday for block  
 check crontab file structure modification?    
-change planned time for block    
+change planned time for block      
+add periodicity / weekdays for add activity to block (modify addActivity for use with today, pass 0:s ?)    
