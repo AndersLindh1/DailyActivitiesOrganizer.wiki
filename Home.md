@@ -66,9 +66,8 @@ try except for input?
 check block change order: possible to exit with same order?
 
 ## Work in progress    
-!!addActivity block: max_order is wrong, time_done = null instead of 0. Why??  
-wrong entries loaded for today!  
-check location for files in different OS
+
+check location for files in different OS (pathlib, Path?)
 
 ## Done
 Github   
