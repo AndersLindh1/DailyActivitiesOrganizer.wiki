@@ -65,7 +65,8 @@ more help texts?
 try except for input?   
 check block change order: possible to exit with same order?
 
-## Work in progress    
+## Work in progress      
+activities from block.json disapers? write to block instead of today somewhere??
 
 check location for files in different OS (pathlib, Path?)
 
