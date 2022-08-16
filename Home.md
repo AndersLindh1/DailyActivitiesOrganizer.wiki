@@ -66,7 +66,7 @@ try except for input?
 check block change order: possible to exit with same order?
 
 ## Work in progress      
-activities from block.json disapers? write to block instead of today somewhere??
+
 
 check location for files in different OS (pathlib, Path?)
 
@@ -97,4 +97,7 @@ change order for block
 change periodicity/weekday for block  
 check crontab file structure modification?    
 change planned time for block      
-add periodicity / weekdays for add activity to block (modify addActivity for use with today, pass 0:s ?)    
+add periodicity / weekdays for add activity to block (modify addActivity for use with today, pass 0:s ?)      
+file debug.do in config folder is the flag for adding debug info in debug.txt (no debug.do file: no entries added)  
+activities from block.json disapers? write to block instead of today somewhere??  
+got periodicity to work again  
